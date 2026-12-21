@@ -37,11 +37,6 @@ At work, I build ETL pipelines (Talend) and dashboards (Qlik Sense). On my own, 
 | [CDataframe](https://github.com/MatteoLouet/Projet_C) | A minimal dataframe library written from scratch: columns, insertion, deletion, display. Team project. | C |
 | [Study planner](https://github.com/MatteoLouet/Projet-web-ING-1-BDML-) | Web app to plan study sessions, with a front end and a server. | TypeScript, Vite |
 
-## GitHub stats
+## Languages
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=MatteoLouet&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatteoLouet&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
-<img src="https://streak-stats.demolab.com?user=MatteoLouet&hide_border=true" alt="GitHub streak" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatteoLouet&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
