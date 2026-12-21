@@ -1,5 +1,7 @@
 # Hi, I'm Mattéo Louet
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-matteolouet.github.io-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white)](https://matteolouet.github.io)
+
 Engineering student in **Big Data & Machine Learning** at Efrei Paris, and **data analyst apprentice**.
 At work, I build ETL pipelines (Talend) and dashboards (Qlik Sense). On my own, I build forecasting and ML projects on French open data.
 
@@ -34,6 +36,8 @@ At work, I build ETL pipelines (Talend) and dashboards (Qlik Sense). On my own, 
 |---|---|---|
 | [Electricity demand forecasting](https://github.com/MatteoLouet/electricity-demand-forecasting) | Day-ahead forecast of French electricity demand from 13 years of RTE eCO2mix regional data, weather and calendar, benchmarked against naive baselines. Work in progress. | Python, pandas, scikit-learn |
 | [NASA C-MAPSS predictive maintenance](https://github.com/MatteoLouet/NASA-C-MAPSS-FD001-engine-degradation-ML-Project-) | Seven classifiers compared to flag turbofan engines within 30 cycles of failure (NASA C-MAPSS FD001). | Python, scikit-learn |
+| [ANFR antenna sites dashboard](https://github.com/MatteoLouet/anfr-supports-dashboard) | Who owns France's mobile antenna sites (ANFR register, 2018-2026): the shift to tower companies, owner concentration, territorial dependency. | Python, Streamlit |
+| [Paris shortest paths](https://github.com/MatteoLouet/paris-shortest-paths) | Dijkstra, A*, greedy and BFS compared on the OpenStreetMap street network of Paris, with an animated web app. | Python, OSMnx |
 | [Study planner](https://github.com/MatteoLouet/study-planner) | Turns a study goal into a 4-week plan with an LLM (Llama 3.3 via Groq). | TypeScript, React, Express |
 | [RoverRun](https://github.com/MatteoLouet/RoverRun) | A rover builds a tree of possible moves on a cost map and follows the cheapest branch. Team project. | C |
 | [CDataframe](https://github.com/MatteoLouet/cdataframe) | A dataframe library written from scratch: columns, insertion, deletion, display. Team project. | C |
