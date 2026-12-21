@@ -5,7 +5,6 @@
 Engineering student in **Big Data & Machine Learning** at Efrei Paris, and **data analyst apprentice**.
 At work, I build ETL pipelines (Talend) and dashboards (Qlik Sense). On my own, I build forecasting and ML projects on French open data.
 
-- Currently working on: day-ahead electricity demand forecasting with RTE data
 - Currently learning: time series validation, dbt, Scala
 - Looking for: a data / ML internship (summer 2027)
 
@@ -34,7 +33,7 @@ At work, I build ETL pipelines (Talend) and dashboards (Qlik Sense). On my own, 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Electricity demand forecasting](https://github.com/MatteoLouet/electricity-demand-forecasting) | Day-ahead forecast of French electricity demand from 13 years of RTE eCO2mix regional data, weather and calendar, benchmarked against naive baselines. Work in progress. | Python, pandas, scikit-learn |
+| [Electricity demand forecasting](https://github.com/MatteoLouet/electricity-demand-forecasting) | Leakage-free hourly day-ahead forecast of French electricity demand (RTE eCO2mix, forecast weather, calendar). LightGBM reaches a test MAE of 970.8 MW (MAPE 1.9%), against 1,108.7 MW for RTE's bias-corrected day-ahead forecast; on par with RTE in cross-validation. SHAP analysis and Streamlit dashboard. | Python, LightGBM, SHAP, Streamlit |
 | [NASA C-MAPSS predictive maintenance](https://github.com/MatteoLouet/NASA-C-MAPSS-FD001-engine-degradation-ML-Project-) | Seven classifiers compared to flag turbofan engines within 30 cycles of failure (NASA C-MAPSS FD001). | Python, scikit-learn |
 | [ANFR antenna sites dashboard](https://github.com/MatteoLouet/anfr-supports-dashboard) | Who owns France's mobile antenna sites (ANFR register, 2018-2026): the shift to tower companies, owner concentration, territorial dependency. | Python, Streamlit |
 | [Paris shortest paths](https://github.com/MatteoLouet/paris-shortest-paths) | Dijkstra, A*, greedy and BFS compared on the OpenStreetMap street network of Paris, with an animated web app. | Python, OSMnx |
