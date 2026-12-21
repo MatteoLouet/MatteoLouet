@@ -32,10 +32,11 @@ At work, I build ETL pipelines (Talend) and dashboards (Qlik Sense). On my own, 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Electricity demand forecasting](https://github.com/MatteoLouet/electricity-demand-forecasting) | Day-ahead forecast of French electricity demand (RTE eCO2mix, 12 regions, weather, calendar), benchmarked against naive baselines. Work in progress. | Python, pandas, scikit-learn |
-| [RoverRun](https://github.com/MatteoLouet/RoverRun) | Rover path planning on a cost map using a decision tree, stacks and queues. Team project. | C |
-| [CDataframe](https://github.com/MatteoLouet/Projet_C) | A minimal dataframe library written from scratch: columns, insertion, deletion, display. Team project. | C |
-| [Study planner](https://github.com/MatteoLouet/Projet-web-ING-1-BDML-) | Web app to plan study sessions, with a front end and a server. | TypeScript, Vite |
+| [Electricity demand forecasting](https://github.com/MatteoLouet/electricity-demand-forecasting) | Day-ahead forecast of French electricity demand from 13 years of RTE eCO2mix regional data, weather and calendar, benchmarked against naive baselines. Work in progress. | Python, pandas, scikit-learn |
+| [NASA C-MAPSS predictive maintenance](https://github.com/MatteoLouet/NASA-C-MAPSS-FD001-engine-degradation-ML-Project-) | Seven classifiers compared to flag turbofan engines within 30 cycles of failure (NASA C-MAPSS FD001). | Python, scikit-learn |
+| [Study planner](https://github.com/MatteoLouet/study-planner) | Turns a study goal into a 4-week plan with an LLM (Llama 3.3 via Groq). | TypeScript, React, Express |
+| [RoverRun](https://github.com/MatteoLouet/RoverRun) | A rover builds a tree of possible moves on a cost map and follows the cheapest branch. Team project. | C |
+| [CDataframe](https://github.com/MatteoLouet/cdataframe) | A dataframe library written from scratch: columns, insertion, deletion, display. Team project. | C |
 
 ## Languages
 
